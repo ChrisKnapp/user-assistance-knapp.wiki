@@ -1,9 +1,9 @@
 # User wiki
 
 ## TOC
-1.[Sub-title](#Sub-title)
-2.[myImage](#myImage)
-3.[myEmail](#myEmail)
+1. [Sub-Title](#Sub-title)
+2. [myImage](#myImage)
+3. [myEmail](#myEmail)
 
 ## Sub-title
 
